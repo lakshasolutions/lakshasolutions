@@ -30,7 +30,7 @@
 
 ## Connect With Us
 
-- [LinkedIn](https://www.linkedin.com/company/lakshasolution/) • [X (Twitter)](https://x.com/lakshasolutions) • [Facebook](https://www.facebook.com/lakshasolutions/) • [Instagram](https://www.instagram.com/lakshasolutions/) • [YouTube](https://www.youtube.com/@lakshasolutions)
+- [LinkedIn](https://www.linkedin.com/company/lakshasolutions/) • [X (Twitter)](https://x.com/lakshasolutions) • [Facebook](https://www.facebook.com/lakshasolutions/) • [Instagram](https://www.instagram.com/lakshasolutions/) • [YouTube](https://www.youtube.com/@lakshasolutions)
 - [Clutch](https://clutch.co/profile/laksha-solutions) • [Sortlist](https://www.sortlist.com/agency/laksha-solutions) • [Crunchbase](https://www.crunchbase.com/organization/laksha-solutions) • [Trustpilot](https://www.trustpilot.com/review/lakshasolutions.in)
 - [Dev.to](https://dev.to/laksha_solutions) • [Hashnode](https://hashnode.com/@lakshasolutions) • [Medium](https://medium.com/@lakshasolution) • [Hugging Face](https://huggingface.co/lakshasolutions)
 
